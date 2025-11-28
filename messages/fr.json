@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "programs": "Programmes",
+    "getInvolved": "S'Impliquer",
+    "donate": "Faire un Don",
+    "news": "Actualités",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Lutter Contre la Faim, Nourrir l'Espoir",
+    "subtitle": "Ensemble, nous pouvons mettre fin à la faim mondiale grâce à l'agriculture durable et aux programmes de sécurité alimentaire",
+    "cta": "Faire la Différence",
+    "learnMore": "En Savoir Plus"
+  },
+  "mission": {
+    "title": "Notre Mission",
+    "description": "Project Wheat and Rice se consacre à la lutte contre la faim mondiale et la malnutrition en promouvant l'agriculture durable, en soutenant les petits agriculteurs et en assurant la sécurité alimentaire des communautés vulnérables dans le monde entier.",
+    "vision": "Un monde où personne ne se couche avec la faim",
+    "approach": "Notre approche combine des techniques agricoles innovantes, l'éducation et l'autonomisation des communautés pour créer un changement durable."
+  },
+  "impact": {
+    "title": "Notre Impact",
+    "families": "Familles Aidées",
+    "countries": "Pays Servis",
+    "farmers": "Agriculteurs Formés",
+    "tons": "Tonnes de Nourriture Distribuées"
+  },
+  "programs": {
+    "title": "Nos Programmes",
+    "sustainable": {
+      "title": "Agriculture Durable",
+      "description": "Former les agriculteurs aux techniques agricoles modernes et écologiques pour augmenter les rendements et assurer la sécurité alimentaire à long terme."
+    },
+    "distribution": {
+      "title": "Distribution Alimentaire",
+      "description": "Fournir une aide alimentaire d'urgence aux communautés touchées par les catastrophes naturelles, les conflits et l'extrême pauvreté."
+    },
+    "education": {
+      "title": "Éducation Nutritionnelle",
+      "description": "Enseigner aux communautés la nutrition appropriée, la préparation des aliments et la santé pour lutter contre la malnutrition."
+    },
+    "support": {
+      "title": "Soutien aux Agriculteurs",
+      "description": "Offrir des semences, des outils et un soutien financier aux petits agriculteurs pour les aider à prospérer et nourrir leurs communautés."
+    }
+  },
+  "donate": {
+    "title": "Faire un Don",
+    "subtitle": "Votre contribution nous aide à lutter contre la faim et à transformer des vies",
+    "monthly": "Mensuel",
+    "oneTime": "Une fois",
+    "amount": "Montant",
+    "custom": "Montant Personnalisé",
+    "button": "Faire un Don",
+    "secure": "Paiement sécurisé par Stripe"
+  },
+  "getInvolved": {
+    "title": "S'Impliquer",
+    "volunteer": {
+      "title": "Bénévolat",
+      "description": "Rejoignez notre équipe de bénévoles dévoués qui font la différence dans les communautés du monde entier."
+    },
+    "partner": {
+      "title": "Partenariat",
+      "description": "Collaborez avec nous pour amplifier notre impact et atteindre plus de communautés dans le besoin."
+    },
+    "fundraise": {
+      "title": "Collecte de Fonds",
+      "description": "Lancez votre propre campagne de collecte de fonds pour soutenir notre mission."
+    },
+    "corporate": {
+      "title": "Dons d'Entreprise",
+      "description": "Engagez vos employés et clients à travers des programmes de responsabilité sociale d'entreprise."
+    }
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "subtitle": "Vous avez des questions ou vous voulez en savoir plus ? Nous serions ravis de vous entendre.",
+    "name": "Nom Complet",
+    "email": "Adresse Email",
+    "phone": "Numéro de Téléphone",
+    "message": "Message",
+    "send": "Envoyer le Message",
+    "info": {
+      "address": "123 Hope Street, Global City, GC 12345",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@projectwheatrice.org"
+    }
+  },
+  "footer": {
+    "tagline": "Lutter contre la faim, une communauté à la fois.",
+    "quickLinks": "Liens Rapides",
+    "followUs": "Suivez-Nous",
+    "newsletter": {
+      "title": "Abonnez-vous à Notre Newsletter",
+      "placeholder": "Entrez votre email",
+      "button": "S'abonner"
+    },
+    "copyright": "© 2025 Project Wheat and Rice. Tous droits réservés.",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation"
+  },
+  "news": {
+    "title": "Dernières Nouvelles et Mises à Jour",
+    "readMore": "Lire Plus",
+    "categories": "Catégories",
+    "recent": "Articles Récents"
+  }
+}

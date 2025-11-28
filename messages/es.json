@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "programs": "Programas",
+    "getInvolved": "Participa",
+    "donate": "Donar",
+    "news": "Noticias",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "Luchando Contra el Hambre, Nutriendo la Esperanza",
+    "subtitle": "Juntos, podemos acabar con el hambre global a través de la agricultura sostenible y programas de seguridad alimentaria",
+    "cta": "Haz la Diferencia",
+    "learnMore": "Saber Más"
+  },
+  "mission": {
+    "title": "Nuestra Misión",
+    "description": "Project Wheat and Rice se dedica a combatir el hambre global y la desnutrición promoviendo la agricultura sostenible, apoyando a pequeños agricultores y garantizando la seguridad alimentaria para comunidades vulnerables en todo el mundo.",
+    "vision": "Un mundo donde nadie se vaya a dormir con hambre",
+    "approach": "Nuestro enfoque combina técnicas agrícolas innovadoras, educación y empoderamiento comunitario para crear un cambio duradero."
+  },
+  "impact": {
+    "title": "Nuestro Impacto",
+    "families": "Familias Ayudadas",
+    "countries": "Países Atendidos",
+    "farmers": "Agricultores Capacitados",
+    "tons": "Toneladas de Alimentos Distribuidas"
+  },
+  "programs": {
+    "title": "Nuestros Programas",
+    "sustainable": {
+      "title": "Agricultura Sostenible",
+      "description": "Capacitando a agricultores en técnicas agrícolas modernas y ecológicas para aumentar los rendimientos y garantizar la seguridad alimentaria a largo plazo."
+    },
+    "distribution": {
+      "title": "Distribución de Alimentos",
+      "description": "Proporcionando ayuda alimentaria de emergencia a comunidades afectadas por desastres naturales, conflictos y pobreza extrema."
+    },
+    "education": {
+      "title": "Educación Nutricional",
+      "description": "Enseñando a las comunidades sobre nutrición adecuada, preparación de alimentos y salud para combatir la desnutrición."
+    },
+    "support": {
+      "title": "Apoyo a Agricultores",
+      "description": "Ofreciendo semillas, herramientas y apoyo financiero a pequeños agricultores para ayudarlos a prosperar y alimentar a sus comunidades."
+    }
+  },
+  "donate": {
+    "title": "Hacer una Donación",
+    "subtitle": "Tu contribución nos ayuda a luchar contra el hambre y transformar vidas",
+    "monthly": "Mensual",
+    "oneTime": "Una vez",
+    "amount": "Cantidad",
+    "custom": "Cantidad Personalizada",
+    "button": "Donar Ahora",
+    "secure": "Pago seguro con Stripe"
+  },
+  "getInvolved": {
+    "title": "Participa",
+    "volunteer": {
+      "title": "Voluntario",
+      "description": "Únete a nuestro equipo de voluntarios dedicados que marcan la diferencia en comunidades de todo el mundo."
+    },
+    "partner": {
+      "title": "Asóciate con Nosotros",
+      "description": "Colabora con nosotros para amplificar nuestro impacto y llegar a más comunidades necesitadas."
+    },
+    "fundraise": {
+      "title": "Recaudar Fondos",
+      "description": "Inicia tu propia campaña de recaudación de fondos para apoyar nuestra misión."
+    },
+    "corporate": {
+      "title": "Donaciones Corporativas",
+      "description": "Involucra a tus empleados y clientes a través de programas de responsabilidad social corporativa."
+    }
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Tienes preguntas o quieres saber más? Nos encantaría saber de ti.",
+    "name": "Nombre Completo",
+    "email": "Correo Electrónico",
+    "phone": "Número de Teléfono",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "info": {
+      "address": "123 Hope Street, Global City, GC 12345",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@projectwheatrice.org"
+    }
+  },
+  "footer": {
+    "tagline": "Luchando contra el hambre, una comunidad a la vez.",
+    "quickLinks": "Enlaces Rápidos",
+    "followUs": "Síguenos",
+    "newsletter": {
+      "title": "Suscríbete a Nuestro Boletín",
+      "placeholder": "Ingresa tu correo",
+      "button": "Suscribirse"
+    },
+    "copyright": "© 2025 Project Wheat and Rice. Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  },
+  "news": {
+    "title": "Últimas Noticias y Actualizaciones",
+    "readMore": "Leer Más",
+    "categories": "Categorías",
+    "recent": "Publicaciones Recientes"
+  }
+}

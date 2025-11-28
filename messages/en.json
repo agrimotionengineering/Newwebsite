@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "programs": "Our Programs",
+    "getInvolved": "Get Involved",
+    "donate": "Donate",
+    "news": "News",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Fighting Hunger, Nourishing Hope",
+    "subtitle": "Together, we can end global hunger through sustainable agriculture and food security programs",
+    "cta": "Make a Difference",
+    "learnMore": "Learn More"
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "Project Wheat and Rice is dedicated to combating global hunger and malnutrition by promoting sustainable agriculture, supporting small-scale farmers, and ensuring food security for vulnerable communities worldwide.",
+    "vision": "A world where no one goes to bed hungry",
+    "approach": "Our approach combines innovative farming techniques, education, and community empowerment to create lasting change."
+  },
+  "impact": {
+    "title": "Our Impact",
+    "families": "Families Helped",
+    "countries": "Countries Served",
+    "farmers": "Farmers Trained",
+    "tons": "Tons of Food Distributed"
+  },
+  "programs": {
+    "title": "Our Programs",
+    "sustainable": {
+      "title": "Sustainable Agriculture",
+      "description": "Training farmers in modern, eco-friendly farming techniques to increase crop yields and ensure long-term food security."
+    },
+    "distribution": {
+      "title": "Food Distribution",
+      "description": "Providing emergency food aid to communities affected by natural disasters, conflicts, and extreme poverty."
+    },
+    "education": {
+      "title": "Nutrition Education",
+      "description": "Teaching communities about proper nutrition, food preparation, and health to combat malnutrition."
+    },
+    "support": {
+      "title": "Farmer Support",
+      "description": "Offering seeds, tools, and financial support to small-scale farmers to help them thrive and feed their communities."
+    }
+  },
+  "donate": {
+    "title": "Make a Donation",
+    "subtitle": "Your contribution helps us fight hunger and transform lives",
+    "monthly": "Monthly",
+    "oneTime": "One-time",
+    "amount": "Amount",
+    "custom": "Custom Amount",
+    "button": "Donate Now",
+    "secure": "Secure payment powered by Stripe"
+  },
+  "getInvolved": {
+    "title": "Get Involved",
+    "volunteer": {
+      "title": "Volunteer",
+      "description": "Join our team of dedicated volunteers making a difference in communities worldwide."
+    },
+    "partner": {
+      "title": "Partner With Us",
+      "description": "Collaborate with us to amplify our impact and reach more communities in need."
+    },
+    "fundraise": {
+      "title": "Fundraise",
+      "description": "Start your own fundraising campaign to support our mission."
+    },
+    "corporate": {
+      "title": "Corporate Giving",
+      "description": "Engage your employees and customers through corporate social responsibility programs."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have questions or want to learn more? We'd love to hear from you.",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "message": "Message",
+    "send": "Send Message",
+    "info": {
+      "address": "123 Hope Street, Global City, GC 12345",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@projectwheatrice.org"
+    }
+  },
+  "footer": {
+    "tagline": "Fighting hunger, one community at a time.",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "newsletter": {
+      "title": "Subscribe to Our Newsletter",
+      "placeholder": "Enter your email",
+      "button": "Subscribe"
+    },
+    "copyright": "© 2025 Project Wheat and Rice. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "news": {
+    "title": "Latest News & Updates",
+    "readMore": "Read More",
+    "categories": "Categories",
+    "recent": "Recent Posts"
+  }
+}
